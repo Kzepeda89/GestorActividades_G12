@@ -24,6 +24,9 @@
                     <asp:ListItem Text="-- Seleccione un evento --" Value=""></asp:ListItem>
                     <asp:ListItem Text="Torneo de Ajedrez" Value="1"></asp:ListItem>
                     <asp:ListItem Text="Taller de Oratoria" Value="2"></asp:ListItem>
+                    <asp:ListItem Text="Canto Tipo Bad Bunny" Value="1"></asp:ListItem>
+                    <asp:ListItem Text="Torneo de Chibolas" Value="1"></asp:ListItem>
+                    <asp:ListItem Text="Torneo de Trompo" Value="1"></asp:ListItem>
                 </asp:DropDownList>
                 <asp:RequiredFieldValidator ID="rfvEvento" runat="server" ControlToValidate="ddlEventoInscripcion" InitialValue=""
                     ErrorMessage="* Seleccione un evento" ForeColor="Red" Display="Dynamic" ValidationGroup="vgInscripcion"></asp:RequiredFieldValidator>
