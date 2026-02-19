@@ -16,7 +16,9 @@
                 <li><a href="Eventos.aspx" style="color:white; text-decoration:none;">Eventos</a></li>
                 <li><a href="Inscripciones.aspx" style="color:white; text-decoration:none;">Inscripciones</a></li>
                 <li><a href="Certificaciones.aspx" style="color:white; text-decoration:none;">Certificaciones</a></li>
-                <li style="margin-left:auto;"><a href="Login.aspx" style="color:white; text-decoration:none;">Cerrar Sesión</a></li>
+               <li style="margin-left:auto;">
+    <asp:LinkButton ID="lnkCerrarSesion" runat="server" OnClick="lnkCerrarSesion_Click" style="color:white; text-decoration:none;">Cerrar Sesión</asp:LinkButton>
+</li>
             </ul>
         </nav>
 
