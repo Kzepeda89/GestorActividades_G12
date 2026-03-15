@@ -83,6 +83,7 @@
     <Compile Include="Certificaciones.aspx.designer.cs">
       <DependentUpon>Certificaciones.aspx</DependentUpon>
     </Compile>
+    <Compile Include="Conexion.cs" />
     <Compile Include="Default.aspx.cs">
       <DependentUpon>Default.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>

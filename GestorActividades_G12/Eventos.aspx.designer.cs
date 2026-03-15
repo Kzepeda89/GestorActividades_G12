@@ -42,13 +42,13 @@ namespace GestorActividades_G12
         protected global::System.Web.UI.WebControls.DropDownList ddlCategoria;
 
         /// <summary>
-        /// Control rfvCategoria.
+        /// Control rfvCat.
         /// </summary>
         /// <remarks>
         /// Campo generado automáticamente.
         /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.RequiredFieldValidator rfvCategoria;
+        protected global::System.Web.UI.WebControls.RequiredFieldValidator rfvCat;
 
         /// <summary>
         /// Control txtCupos.
