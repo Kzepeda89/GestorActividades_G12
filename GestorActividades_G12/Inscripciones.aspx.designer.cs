@@ -24,31 +24,22 @@ namespace GestorActividades_G12
         protected global::System.Web.UI.WebControls.TextBox txtCarnet;
 
         /// <summary>
-        /// Control rfvCarnet.
+        /// Control txtEstudiante.
         /// </summary>
         /// <remarks>
         /// Campo generado automáticamente.
         /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.RequiredFieldValidator rfvCarnet;
+        protected global::System.Web.UI.WebControls.TextBox txtEstudiante;
 
         /// <summary>
-        /// Control ddlEventoInscripcion.
+        /// Control ddlEventosDisponibles.
         /// </summary>
         /// <remarks>
         /// Campo generado automáticamente.
         /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.DropDownList ddlEventoInscripcion;
-
-        /// <summary>
-        /// Control rfvEvento.
-        /// </summary>
-        /// <remarks>
-        /// Campo generado automáticamente.
-        /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
-        /// </remarks>
-        protected global::System.Web.UI.WebControls.RequiredFieldValidator rfvEvento;
+        protected global::System.Web.UI.WebControls.DropDownList ddlEventosDisponibles;
 
         /// <summary>
         /// Control btnInscribir.
@@ -58,6 +49,24 @@ namespace GestorActividades_G12
         /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
         /// </remarks>
         protected global::System.Web.UI.WebControls.Button btnInscribir;
+
+        /// <summary>
+        /// Control txtBuscarCarnet.
+        /// </summary>
+        /// <remarks>
+        /// Campo generado automáticamente.
+        /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.TextBox txtBuscarCarnet;
+
+        /// <summary>
+        /// Control btnBuscar.
+        /// </summary>
+        /// <remarks>
+        /// Campo generado automáticamente.
+        /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Button btnBuscar;
 
         /// <summary>
         /// Control gvInscripciones.
